@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Método Simplex - UEG</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo-ueg">
+    <div class="barra-institucional"></div>
+
+    <div class="cabecalho-ueg">
+      <div class="logo-area">
+        <img src="logo-ueg.png" alt="Logo da Universidade Estadual de Goiás" class="logo-ueg" />
+      </div>
+
+      <div class="linha-divisoria"></div>
+
+      <div class="titulo-area">
+        <span class="etiqueta">Projeto Acadêmico</span>
+        <h1>Sistema de Resolução pelo Método Simplex</h1>
+        <p>
+          Implementação procedural para resolução de problemas de Programação Linear
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="bloco-apresentacao">
+      <div>
+        <h2>Fase Final - Implementação + Apresentação</h2>
+        <p>
+          Sistema desenvolvido para demonstrar, na prática, o funcionamento do algoritmo
+          Simplex, apresentando a tabela inicial, as iterações, os pivôs e a solução ótima.
+        </p>
+      </div>
+
+      <div class="dados-projeto">
+        <p><strong>Instituição:</strong> Universidade Estadual de Goiás</p>
+        <p><strong>Curso:</strong> Sistemas de Informação</p>
+        <p><strong>Aluno:</strong> Alberto Almeida Silva Moreira</p>
+        <p><strong>Tema:</strong> Método Simplex</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Configuração do Problema</h2>
+
+      <p class="descricao">
+        Informe a quantidade de variáveis de decisão e restrições. O sistema trabalha com
+        problemas de maximização e restrições do tipo menor ou igual.
+      </p>
+
+      <div class="grid">
+        <div class="campo">
+          <label for="qtdVariaveis">Quantidade de variáveis</label>
+          <input type="number" id="qtdVariaveis" min="1" value="2" />
+        </div>
+
+        <div class="campo">
+          <label for="qtdRestricoes">Quantidade de restrições</label>
+          <input type="number" id="qtdRestricoes" min="1" value="2" />
+        </div>
+      </div>
+
+      <button onclick="gerarFormulario()" class="btn">
+        Gerar formulário
+      </button>
+    </section>
+
+    <section id="areaFormulario" class="card oculto"></section>
+
+    <section id="areaResultados" class="card oculto"></section>
+  </main>
+
+  <footer class="rodape">
+    <p>Universidade Estadual de Goiás - Sistema acadêmico para o Método Simplex</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

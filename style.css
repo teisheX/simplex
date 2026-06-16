@@ -1,0 +1,400 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --azul-ueg: #170c83;
+  --azul-ueg-escuro: #0d0752;
+  --azul-ueg-claro: #f1f0ff;
+  --cinza-fundo: #f5f6fa;
+  --cinza-texto: #334155;
+  --cinza-suave: #e5e7eb;
+  --branco: #ffffff;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background: var(--cinza-fundo);
+  color: var(--cinza-texto);
+  line-height: 1.6;
+}
+
+/* TOPO */
+
+.topo-ueg {
+  background: var(--branco);
+  border-bottom: 1px solid var(--cinza-suave);
+  box-shadow: 0 4px 20px rgba(13, 7, 82, 0.08);
+}
+
+.barra-institucional {
+  height: 8px;
+  background: var(--azul-ueg);
+}
+
+.cabecalho-ueg {
+  width: 95%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 0;
+  display: grid;
+  grid-template-columns: 390px 1px 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-ueg {
+  width: 100%;
+  max-width: 390px;
+  height: auto;
+  display: block;
+}
+
+.linha-divisoria {
+  width: 1px;
+  height: 115px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--azul-ueg),
+    transparent
+  );
+}
+
+.titulo-area {
+  padding-left: 4px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: var(--azul-ueg-claro);
+  color: var(--azul-ueg);
+  border: 1px solid rgba(23, 12, 131, 0.18);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 10px;
+}
+
+.titulo-area h1 {
+  color: var(--azul-ueg);
+  font-size: 32px;
+  line-height: 1.18;
+  margin-bottom: 8px;
+  font-weight: 800;
+}
+
+.titulo-area p {
+  color: #475569;
+  font-size: 16px;
+  max-width: 640px;
+}
+
+/* CONTEÚDO */
+
+.container {
+  width: 95%;
+  max-width: 1180px;
+  margin: 30px auto;
+}
+
+.bloco-apresentacao {
+  background: linear-gradient(135deg, var(--azul-ueg), var(--azul-ueg-escuro));
+  color: white;
+  padding: 26px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 26px;
+  box-shadow: 0 10px 26px rgba(13, 7, 82, 0.18);
+}
+
+.bloco-apresentacao h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.bloco-apresentacao p {
+  opacity: 0.95;
+}
+
+.dados-projeto {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 5px solid white;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.card {
+  background: var(--branco);
+  padding: 26px;
+  margin-bottom: 24px;
+  border-radius: 14px;
+  border: 1px solid var(--cinza-suave);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.card h2 {
+  color: var(--azul-ueg);
+  font-size: 24px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--azul-ueg-claro);
+}
+
+.card h3 {
+  color: var(--azul-ueg);
+  margin: 22px 0 12px;
+  font-size: 20px;
+}
+
+.descricao {
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.campo label {
+  font-weight: 700;
+  color: var(--azul-ueg-escuro);
+  margin-bottom: 6px;
+}
+
+input {
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #ffffff;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--azul-ueg);
+  box-shadow: 0 0 0 3px rgba(23, 12, 131, 0.12);
+}
+
+.btn {
+  background: var(--azul-ueg);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 10px;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--azul-ueg-escuro);
+  transform: translateY(-1px);
+}
+
+.btn-secundario {
+  background: var(--azul-ueg-escuro);
+}
+
+.btn-secundario:hover {
+  background: #070433;
+}
+
+/* FORMULÁRIO SIMPLEX */
+
+.linha-coeficientes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+  align-items: center;
+  background: var(--azul-ueg-claro);
+  border: 1px solid rgba(23, 12, 131, 0.12);
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.linha-coeficientes input {
+  width: 90px;
+  background: white;
+}
+
+.operador {
+  font-weight: 800;
+  color: var(--azul-ueg);
+}
+
+/* TABELAS */
+
+.tabela-container {
+  overflow-x: auto;
+  margin-top: 12px;
+  margin-bottom: 24px;
+  border: 1px solid var(--cinza-suave);
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: var(--azul-ueg);
+  color: white;
+  padding: 11px;
+  text-align: center;
+  font-size: 14px;
+}
+
+td {
+  border: 1px solid var(--cinza-suave);
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+tr:nth-child(even) {
+  background: #fafafa;
+}
+
+td:first-child {
+  background: var(--azul-ueg-claro);
+  color: var(--azul-ueg);
+  font-weight: 800;
+}
+
+/* ITERAÇÕES E RESULTADOS */
+
+.info-iteracao {
+  background: var(--azul-ueg-claro);
+  border-left: 5px solid var(--azul-ueg);
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.resultado-final {
+  background: #f0fdf4;
+  border-left: 5px solid #16a34a;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.resultado-final h3 {
+  color: #166534;
+}
+
+.alerta {
+  background: #fff7ed;
+  border-left: 5px solid #f97316;
+  padding: 16px;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+.oculto {
+  display: none;
+}
+
+.rodape {
+  text-align: center;
+  padding: 22px;
+  background: var(--azul-ueg);
+  color: white;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+  .cabecalho-ueg {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .logo-ueg {
+    max-width: 360px;
+  }
+
+  .linha-divisoria {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      var(--azul-ueg),
+      transparent
+    );
+  }
+
+  .titulo-area h1 {
+    font-size: 26px;
+  }
+
+  .titulo-area p {
+    margin: 0 auto;
+  }
+
+  .bloco-apresentacao {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .cabecalho-ueg {
+    padding: 22px 0;
+  }
+
+  .logo-ueg {
+    max-width: 290px;
+  }
+
+  .titulo-area h1 {
+    font-size: 23px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .bloco-apresentacao {
+    padding: 20px;
+  }
+
+  .linha-coeficientes input {
+    width: 75px;
+  }
+}
