@@ -26,6 +26,23 @@ Projeto acadêmico de Sistemas de Informação na Universidade Estadual de Goiá
 
 > Escopo: problemas de maximização com restrições do tipo `≤`.
 
+## Exemplo
+
+Uma fábrica faz dois produtos e quer o maior lucro possível com os recursos que tem:
+
+```text
+Maximizar   Z = 3x1 + 5x2
+
+Sujeito a   x1        ≤ 4
+                 2x2  ≤ 12
+            3x1 + 2x2 ≤ 18
+            x1, x2 ≥ 0
+```
+
+O sistema monta a tabela, mostra em cada iteração quem entra na base, quem sai e qual é o elemento pivô, e chega em **x1 = 2, x2 = 6, Z = 36**.
+
+Se o problema não tiver solução limitada, ele avisa. Há também um limite de 50 iterações como proteção.
+
 ## Como funciona
 
 ```mermaid
